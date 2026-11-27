@@ -1,3 +1,3 @@
 #!/bin/bash
-SERVIS="ssh"
+SERVIS="nginx"
 echo "$SERVIS servisi yoxlanilir..."
